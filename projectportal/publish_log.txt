@@ -1,0 +1,138 @@
+2026-04-23 20:14:19 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 401
+ Response: {"error":"Invalid token"}
+
+2026-04-23 20:15:34 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:15:34 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:24:54 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:24:54 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:30:31 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:30:31 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:32:59 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $safe_name in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>34</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught Error: Call to a member function fetch_assoc() on bool in D:\OSPanel\domains\clientsite\api\upload_document.php:38
+Stack trace:
+#0 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>38</b><br />
+
+
+2026-04-23 20:32:59 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $safe_name in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>34</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught Error: Call to a member function fetch_assoc() on bool in D:\OSPanel\domains\clientsite\api\upload_document.php:38
+Stack trace:
+#0 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>38</b><br />
+
+
+2026-04-23 20:33:43 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:33:43 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:34:24 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:34:24 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: {"status":"ok"}
+
+2026-04-23 20:40:52 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $target in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Deprecated</b>:  move_uploaded_file(): Passing null to parameter #2 ($to) of type string is deprecated in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Warning</b>:  move_uploaded_file(): Unable to move &quot;D:\OSPanel\userdata\temp\upload\phpEF80.tmp&quot; to &quot;&quot; in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught ValueError: Path cannot be empty in D:\OSPanel\domains\clientsite\api\upload_document.php:52
+Stack trace:
+#0 D:\OSPanel\domains\clientsite\api\upload_document.php(52): move_uploaded_file()
+#1 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+
+
+2026-04-23 20:40:52 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $target in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Deprecated</b>:  move_uploaded_file(): Passing null to parameter #2 ($to) of type string is deprecated in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Warning</b>:  move_uploaded_file(): Unable to move &quot;D:\OSPanel\userdata\temp\upload\phpEF80.tmp&quot; to &quot;&quot; in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught ValueError: Path cannot be empty in D:\OSPanel\domains\clientsite\api\upload_document.php:52
+Stack trace:
+#0 D:\OSPanel\domains\clientsite\api\upload_document.php(52): move_uploaded_file()
+#1 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+
+
+2026-04-23 20:41:20 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $target in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Deprecated</b>:  move_uploaded_file(): Passing null to parameter #2 ($to) of type string is deprecated in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Warning</b>:  move_uploaded_file(): Unable to move &quot;D:\OSPanel\userdata\temp\upload\php5F62.tmp&quot; to &quot;&quot; in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught ValueError: Path cannot be empty in D:\OSPanel\domains\clientsite\api\upload_document.php:52
+Stack trace:
+#0 D:\OSPanel\domains\clientsite\api\upload_document.php(52): move_uploaded_file()
+#1 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+
+
+2026-04-23 20:41:20 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe
+HTTP code: 200
+ Response: <br />
+<b>Warning</b>:  Undefined variable $target in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Deprecated</b>:  move_uploaded_file(): Passing null to parameter #2 ($to) of type string is deprecated in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Warning</b>:  move_uploaded_file(): Unable to move &quot;D:\OSPanel\userdata\temp\upload\php5F62.tmp&quot; to &quot;&quot; in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+<br />
+<b>Fatal error</b>:  Uncaught ValueError: Path cannot be empty in D:\OSPanel\domains\clientsite\api\upload_document.php:52
+Stack trace:
+#0 D:\OSPanel\domains\clientsite\api\upload_document.php(52): move_uploaded_file()
+#1 {main}
+  thrown in <b>D:\OSPanel\domains\clientsite\api\upload_document.php</b> on line <b>52</b><br />
+
+
+2026-04-23 20:50:01 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe | HTTP: 200 | Response: {"status":"ok"}
+2026-04-23 22:47:05 URL: http://clientsite/api/upload_document.php?token=7262573cb01395f135c48e7b44e0467b5e0a057b2c273c10f9218c4860e932fe | HTTP: 200 | Response: {"status":"ok"}
+2026-04-24 15:24:54 URL: http://clientsite/api/upload_document.php?token=b1b8459f553324a0f2b4e833d7378ebcb9f60550cc20d52637a00d7986d56b93 | HTTP: 200 | Response: {"status":"ok"}
+2026-04-24 15:27:55 URL: http://clientsite/api/upload_document.php?token=b1b8459f553324a0f2b4e833d7378ebcb9f60550cc20d52637a00d7986d56b93 | HTTP: 200 | Response: {"status":"ok"}
+2026-04-24 17:56:44 URL: http://clientsite/api/upload_document.php?token=671372acad18d14f4de5f924736c06f5898c52a7dfa9349384a28fc665097a48 | HTTP: 200 | Response: {"status":"ok"}
+2026-04-26 16:57:24 URL: http://clientsite/api/upload_document.php?token=c2ffa779668019d0a28b7ddb2ccbe545280afe5e96cc40b317417dc23e41d30f | HTTP: 200 | Response: {"status":"ok"}
+2026-04-26 16:58:29 URL: http://clientsite/api/upload_document.php?token=c2ffa779668019d0a28b7ddb2ccbe545280afe5e96cc40b317417dc23e41d30f | HTTP: 200 | Response: {"status":"ok"}
+2026-04-26 17:24:58 URL: http://clientsite/api/upload_document.php?token=bc7aec902b4387a2f799cf9746a97013911f9c00d35bbc50ca0b430f3299aff2 | HTTP: 200 | Response: {"status":"ok"}
